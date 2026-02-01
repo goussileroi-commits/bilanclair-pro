@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>BilanClair Pro - Gestion commerciale</title>
+    <meta
+      name="description"
+      content="BilanClair Pro : gestion des produits, ventes et bilans pour votre entreprise. Fonctionne hors ligne."
+    />
+    <meta name="author" content="BilanClair Pro" />
+
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#0284c7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="BilanClair" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="BilanClair" />
+    <meta name="msapplication-TileColor" content="#0284c7" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- PWA Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/pwa-icons/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="BilanClair - Gestion commerciale" />
+    <meta property="og:description" content="Gérez vos produits, ventes et bilans. Fonctionne même hors ligne." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <meta property="og:url" content="https://bilan-clair-pro.lovable.app" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BilanClair - Gestion commerciale" />
+    <meta name="twitter:description" content="Gérez vos produits, ventes et bilans. Fonctionne même hors ligne." />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <!-- Preconnect to important origins - crossorigin for CORS resources -->
+    <link rel="preconnect" href="https://frkzmqiincjkmqzcwizr.supabase.co" crossorigin />
+    <link rel="dns-prefetch" href="https://frkzmqiincjkmqzcwizr.supabase.co" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Load fonts with display=swap (async-friendly) -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" />
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" />
+    </noscript>
+
+    <!-- Critical inline CSS for FCP -->
+    <style>
+      /* Critical inline CSS for fastest FCP */
+      *,*::before,*::after{box-sizing:border-box}
+      html,body{margin:0;padding:0;overflow-x:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-y;font-family:system-ui,-apple-system,sans-serif}
+      #root{min-height:100vh;background:#f8fafc}
+      @media(prefers-color-scheme:dark){#root{background:#0f172a}}
+      .initial-loader{display:flex;min-height:100vh;align-items:center;justify-content:center;flex-direction:column;gap:1rem}
+      .initial-loader .spinner{width:2.5rem;height:2.5rem;border:3px solid transparent;border-bottom-color:#0284c7;border-radius:50%;animation:spin .8s linear infinite}
+      .initial-loader .brand{font-size:1.25rem;font-weight:600;color:#0284c7;opacity:0;animation:fadeIn .3s ease-out .2s forwards}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes fadeIn{to{opacity:1}}
+    </style>
+  </head>
+
+  <body>
+    <div id="root">
+      <!-- Initial loader with brand for faster perceived FCP -->
+      <div class="initial-loader" id="initial-loader">
+        <div class="spinner"></div>
+        <div class="brand">BilanClair</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- VitePWA handles SW registration automatically -->
+  </body>
+</html>

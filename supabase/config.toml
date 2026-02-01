@@ -1,0 +1,16 @@
+project_id = "frkzmqiincjkmqzcwizr"
+
+[functions.send-invitation]
+verify_jwt = false
+
+[functions.verify-admin-password]
+verify_jwt = false
+
+[functions.send-push-notification]
+verify_jwt = false
+
+[functions.ai-business-chat]
+verify_jwt = false
+
+[functions.notify-employee-login]
+verify_jwt = false
